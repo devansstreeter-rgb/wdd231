@@ -1,8 +1,8 @@
-@media only screen and (min-width: 47rem) {
+@media only screen and (min-width: 641px) {
 
     /* Header */
     header {
-        grid-template-columns: 48px 18rem 1fr 1fr;
+        grid-template-columns: 48px 2fr 2fr 1fr;
     }
 
     #nav-button {
@@ -126,10 +126,41 @@
         padding: 0 1rem;
     }
 
+    /* Discovery */
+    #discover-main {
+        grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+    }
+
+    .place-card {
+        grid-template-areas:
+        "";
+    }
+
+    @keyframes places {
+    0% {
+        filter: grayscale(0%);
+    }
+    100% {
+        filter: grayscale(90%);
+    }
+    }
+
+    .place-card:hover {
+        filter: grayscale(75%);
+        transition: all 0.25s ease-in;
+    }
+
     /* Footer */
     footer {
         flex-direction: row;
         align-items: center;
         flex-wrap: wrap;
+    }
+}
+
+@media only screen and (min-width: 1025px) {
+    .place-card {
+        grid-template-areas:
+        "";
     }
 }

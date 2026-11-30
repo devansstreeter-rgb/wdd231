@@ -19,7 +19,8 @@
         <link rel="stylesheet" href="styles/larger.css">
         <script src="scripts/navigation.js" defer></script>
         <script type="module" src="scripts/getdates.js"></script>
-        <script type="module" src="scripts/discover.js"></script>
+        <script type="module" src="data/places.mjs"></script>
+        <script type="module" src="scripts/discover.mjs" defer></script>
     </head>
     <body>
         <header>
@@ -39,6 +40,30 @@
             </div>
         </header>
         <main>
+            <h1>Discover Fairbank</h1>
+            <section id="last-visit-message">
+            </section>
+            <section id="discover-main">
         </main>
+        <footer>
+            <ul class="contact-info">
+                <li id="footer-title">Fairbank Chamber of Commerce</li>
+                <li>1973 N RailRoad Ave</li>
+                <li>Fairbank, AZ 85616</li>
+                <li>info@fairbankazcommerce.org</li>
+                <li>(555) 516-1883</li>
+            </ul>
+            <ul class="socials">
+                <li><a href="https://www.linkedin.com/"><img src="images/linkedin.svg" alt="LinkedIn" height="48"></a></li>
+                <li><a href="https://github.com/devansstreeter-rgb/wdd231"><img src="images/github.svg" alt="GitHub" height="48"></a></li>
+                <li><a href="https://www.x.com/"><img src="images/x-logo.svg" alt="X" height="48"></a></li>
+            </ul>
+            <ul class="page-info">
+                <li>WDD231 Class Project</li>
+                <li>Daniel Streeter</li>
+                <li>&copy;<span id="current-year"></span> Fairbank Chamber of Commerce</li>
+                <li>Last Modification: <span id="last-modified"></span></li>
+            </ul>
+        </footer>
     </body>
 </html>
