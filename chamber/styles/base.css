@@ -355,7 +355,6 @@ dialog ul {
 
 .place-card {
     display: grid;
-    width: 300px;
     margin: 0 auto;
     grid-template-areas: 
     "."
@@ -379,18 +378,6 @@ dialog ul {
     background-color: rgb(0,0,0, 75%);
 }
 
-.a {
-    grid-area: a;
-}
-
-.b {
-    grid-area: b;
-}
-
-.c {
-    grid-area: c;
-}
-
 /* Footer */
 footer {
     display: flex;
@@ -398,6 +385,7 @@ footer {
     justify-content: space-evenly;
     align-items: flex-start;
     margin-bottom: 1rem;
+    height: 24rem;
 }
 
 footer li {

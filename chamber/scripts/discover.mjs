@@ -3,7 +3,7 @@ import {places} from "../data/places.mjs";
 const discoverMain = document.querySelector('#discover-main');
 
 let cardCount = 0;
-const belowFold = 4;
+const belowFold = 6;
 places.forEach(place => {
     cardCount++;
     let loadType = "fetchpriority=high";
