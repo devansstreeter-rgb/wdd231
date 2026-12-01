@@ -2,13 +2,19 @@ import {places} from "../data/places.mjs";
 
 const discoverMain = document.querySelector('#discover-main');
 
-
+let cardCount = 0;
+const belowFold = 4;
 places.forEach(place => {
+    cardCount++;
+    let loadType = "fetchpriority=high";
+    if (cardCount > belowFold) {
+        loadType = "loading=lazy";
+    }
     discoverMain.innerHTML += `
     <div class="place-card">
-    <h2>${place.name}</h2>
+    <h3>${place.name}</h3>
     <figure>
-    <img src="${place.img}" width="300" height="200" alt="${place.name}" loading="lazy">
+    <img src="${place.img}" width="300" height="200" alt="${place.name}" ${loadType}>
     <figcaption>
     <address>${place.address}</address>
     <p>${place.description}</p>
@@ -35,5 +41,5 @@ if (lastVisited != timestamp) {
     }
 
 }
-visitMessageSection.innerHTML = visitMessageText;
+visitMessageSection.innerHTML += visitMessageText;
 localStorage.setItem("last-visited", timestamp);

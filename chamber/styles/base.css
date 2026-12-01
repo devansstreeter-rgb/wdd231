@@ -350,6 +350,7 @@ dialog ul {
 #discover-main {
     display: grid;
     grid-template-columns: 1fr;
+    margin: 1rem auto;
 }
 
 .place-card {
@@ -362,7 +363,7 @@ dialog ul {
     "heading";
 }
 
-.place-card h2 {
+.place-card h3 {
     grid-area: heading;
 }
 
@@ -375,7 +376,7 @@ dialog ul {
 .place-card figcaption {
     grid-area: info;
     color: #fff;
-    background-color: rgb(0,0,0, 50%);
+    background-color: rgb(0,0,0, 75%);
 }
 
 .a {
