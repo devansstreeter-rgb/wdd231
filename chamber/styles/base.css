@@ -364,18 +364,33 @@ dialog ul {
     padding: 1rem 0;
     width: 300px;
     grid-template-areas: 
-    "heading"
-    "info";
+    "loc-heading"
+    "loc-image"
+    "loc-address"
+    "loc-desc"
+    "loc-learn-more";
 }
 
 .place-card h2 {
-    grid-area: heading;
+    grid-area: loc-heading;
+}
+
+.place-card address {
+    grid-area: loc-address;
+}
+
+.place-card p {
+    grid-area: loc-desc;
+}
+
+.place-card button {
+    grid-area: loc-learn-more;
 }
 
 .place-card figure {
     width: 100%;
     margin: 0;
-    position: relative;
+    grid-area: loc-image;
 }
 
 /* Footer */
