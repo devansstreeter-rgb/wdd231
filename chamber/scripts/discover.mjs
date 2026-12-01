@@ -2,19 +2,12 @@ import {places} from "../data/places.mjs";
 
 const discoverPlaces = document.querySelector('#discover-places');
 
-let cardCount = 0;
-const belowFold = 8;
 places.forEach(place => {
-    cardCount++;
-    let loadType = "fetchpriority=high";
-    if (cardCount > belowFold) {
-        loadType = "loading=lazy";
-    }
     discoverPlaces.innerHTML += `
     <div class="place-card">
     <h3>${place.name}</h3>
     <figure>
-    <img src="${place.img}" width="300" height="200" alt="${place.name}" ${loadType}>
+    <img src="${place.img}" width="300" height="200" alt="${place.name}" fetchpriority="high">
     <figcaption>
     <address>${place.address}</address>
     <p>${place.description}</p>
