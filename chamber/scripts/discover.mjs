@@ -5,15 +5,13 @@ const discoverPlaces = document.querySelector('#discover-places');
 places.forEach(place => {
     discoverPlaces.innerHTML += `
     <div class="place-card">
-    <h3>${place.name}</h3>
     <figure>
     <img src="${place.img}" width="300" height="200" alt="${place.name}" fetchpriority="high">
-    <figcaption>
+    </figure>
+    <h2>${place.name}</h2>
     <address>${place.address}</address>
     <p>${place.description}</p>
     <button title="learn more">Learn More</button>
-    </figcaption>
-    </figure>
     </div>
     `;
 });
