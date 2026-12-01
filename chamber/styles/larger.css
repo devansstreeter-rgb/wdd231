@@ -128,16 +128,21 @@
 
     /* Discovery */
     #discover-main {
+        height: auto;
+    }
+
+    #discover-places {
         grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
     }
 
-    #discover-main h2 {
+    #discover-places h2 {
         grid-column: 1 / 4;
     }
 
     .place-card {
         grid-template-areas:
-        "";
+        "heading"
+        "info";
     }
 
     @keyframes places {

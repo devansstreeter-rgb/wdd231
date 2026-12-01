@@ -1,6 +1,6 @@
 import {places} from "../data/places.mjs";
 
-const discoverMain = document.querySelector('#discover-main');
+const discoverPlaces = document.querySelector('#discover-places');
 
 let cardCount = 0;
 const belowFold = 6;
@@ -10,7 +10,7 @@ places.forEach(place => {
     if (cardCount > belowFold) {
         loadType = "loading=lazy";
     }
-    discoverMain.innerHTML += `
+    discoverPlaces.innerHTML += `
     <div class="place-card">
     <h3>${place.name}</h3>
     <figure>
