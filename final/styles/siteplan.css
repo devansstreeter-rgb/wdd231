@@ -1,0 +1,36 @@
+:root {
+    --color1: #ff6;
+    --color2: #cc4318;
+    --color3: #1aa;
+    --color4: #1a5;
+    --color5: #428;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+h1, h2 {
+    padding: 0.6rem 1rem 0.3rem;
+    margin-bottom: 0;
+    font-family: "Hammersmith One", sans-serif;
+    color: var(--color1);
+    background-color: var(--color2);
+    border-radius: 2rem;
+}
+
+h2 {
+    max-width: 80%;
+    line-height: 1.5rem;
+}
+
+p {
+    margin: 0.25rem 1.5rem;
+    line-height: 1.25;
+    max-width: 65%;
+}
+
+img {
+    width: 80%;
+    max-width: 800px;
+}
