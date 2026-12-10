@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="/final/favicon.svg" type="image/svg+xml" >
+        <title>Adopt | LocalPetz</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/normalize.css">
+        <link rel="stylesheet" href="styles/base.css">
+        <link rel="stylesheet" href="styles/larger.css">
+        <meta name="author" content="Daniel Streeter">
+        <meta name="description" content="">
+        <meta property="og:title" content="">
+        <meta property="og:description" content="">
+        <meta property="og:url" content="">
+        <meta property="og:image" content="https://devansstreeter-rgb.github.io/wdd231/final/images/open-graph.webp">
+        <script src="scripts/page-standard.js" defer></script>
+        <script src="scripts/pets.mjs" type="module"></script>
+        <script src="scripts/petdex.js" type="module"></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" aria-label="home"><img id="site-logo" src="images/sitelogo.svg" width="120" height="22" alt="LocalPetz logo"></a>
+            <nav id="nav-bar" class="navigation">
+                <a href="petdex.html" class="current-page">Pet Dex</a>
+                <a href="adopt.html">Adopt</a>
+                <a href="my-pet.html">My Pet</a>
+            </nav>
+            <button id="nav-button" class="hamburger" aria-expanded="false" aria-label="expand navigagion"></button>
+        </header>
+        <main>
+        <h1>Check the Pet-Dex</h1>
+        <div id="dex-card-area"></div>
+    </main>
+        <footer>
+            <p>&copy;<span id="current-year"></span> Daniel Streeter</p>
+            <p>Last Modification: <span id="last-modified"></span></p>
+        </footer>
+    </body>
+</html>

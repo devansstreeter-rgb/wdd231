@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="/final/favicon.svg" type="image/svg+xml" >
+        <title>Adopt | LocalPetz</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/normalize.css">
+        <link rel="stylesheet" href="styles/base.css">
+        <link rel="stylesheet" href="styles/larger.css">
+        <meta name="author" content="Daniel Streeter">
+        <meta name="description" content="">
+        <meta property="og:title" content="">
+        <meta property="og:description" content="">
+        <meta property="og:url" content="">
+        <meta property="og:image" content="https://devansstreeter-rgb.github.io/wdd231/final/images/open-graph.webp">
+        <script src="scripts/page-standard.js" defer></script>
+        <!-- <script src="scripts/pets.mjs" type="module"></script> -->
+        <script src="scripts/adopt.js" type="module"></script>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" aria-label="home"><img id="site-logo" src="images/sitelogo.svg" width="120" height="22" alt="LocalPetz logo"></a>
+            <nav id="nav-bar" class="navigation">
+                <a href="petdex.html">Pet Dex</a>
+                <a href="adopt.html" class="current-page">Adopt</a>
+                <a href="my-pet.html">My Pet</a>
+            </nav>
+            <button id="nav-button" class="hamburger" aria-expanded="false" aria-label="expand navigagion"></button>
+        </header>
+        <main>
+            <h1>Customize a New Pet!</h1>
+            <canvas id="pet-preview" class="vpet-device" width="300" height="200">??? Pet Not Found ???</canvas>
+            <form action="finalize.html" id="pet-customizer">
+                <label for="pet-species">Pet Species</label>
+                <span id="l-r-selector">
+                    <input type="hidden" name="petSpecies" id="pet-species" value="Pet 1">
+                    <button type="button" id="left-scroll-button" aria-label="change pet species"></button>
+                    <span id="species-text">default</span>
+                    <button type="button" id="right-scroll-button" aria-label="change pet species"></button>
+                </span>
+                <label for="pet-name">Pet Name</label>
+                <input type="text" id="pet-name" name="petName" required>
+                <fieldset>
+                    <legend>Device Color</legend>
+                    <input type="radio" id="purple" name="deviceColor" value="purple" required>
+                    <label for="purple">Purple</label>
+                    <input type="radio" id="green" name="deviceColor" value="green" required>
+                    <label for="green">Green</label>
+                    <input type="radio" id="orange" name="deviceColor" value="orange" required>
+                    <label for="orange">Orange</label>
+                    <input type="radio" id="grey" name="deviceColor" value="grey" required>
+                    <label for="grey">Grey</label>
+                </fieldset>
+                <label for="backdrop">Backdrop</label>
+                <select id="backdrop" name="backdrop">
+                    <option value="1">Style 1</option>
+                    <option value="2">Style 2</option>
+                    <option value="3">Style 3</option>
+                    <option value="4">Style 4</option>
+                </select>
+                <button type="submit">Adopt</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy;<span id="current-year"></span> Daniel Streeter</p>
+            <p>Last Modification: <span id="last-modified"></span></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,139 @@
+{
+    "vpets": [
+        {
+            "species": "Pet 1",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 2",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 3",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 4",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 5",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 6",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 7",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 8",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 9",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 10",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 11",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 12",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 13",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 14",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        },
+        {
+            "species": "Pet 15",
+            "stage": 0,
+            "entry": "This pet is different just like every other one",
+            "frames": [
+                "000003C00C30100823C42664466240C2418241822004218410080C3003C00000",
+                "0000000003C00C30100823C42664466240C2418241822004218410080C3003C0"
+            ]
+        }
+    ]
+}

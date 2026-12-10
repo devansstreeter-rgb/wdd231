@@ -1,0 +1,70 @@
+:root {
+    --color1: #ff6;
+    --color2: #cc4318;
+    --color3: #1aa;
+    --color4: #1a5;
+    --color5: #428;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+h1, h2, h3 {
+    padding: 0.6rem 1rem 0.3rem;
+    margin-bottom: 0;
+    font-family: "Hammersmith One", sans-serif;
+    color: var(--color1);
+    background-color: var(--color2);
+    border-radius: 2rem;
+}
+
+/* Header */
+
+/* Navigation */
+#nav-bar {
+    display: none;
+}
+
+#nav-bar.show {
+    display: block;
+}
+
+.hamburger::before {
+    content: '\2630';
+}
+
+.hamburger.show::before {
+    content: '\00D7';
+}
+
+a.current-page {
+    border-bottom: 1px solid var(--color2);
+}
+
+/* v-Pet Device */
+.vpet-device {
+    display: block;
+    background-image: url(../images/vpet-render.webp);
+    filter: drop-shadow(1px 6px 4px);
+}
+
+/* Adopt */
+
+#pet-customizer {
+    display: grid;
+}
+
+#left-scroll-button::before {
+    content: '\276E';
+}
+
+#right-scroll-button::before {
+    content: '\276F';
+}
+
+/* Finalize */
+.close-popup::before {
+    content: '\00D7';
+}

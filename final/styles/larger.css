@@ -1,0 +1,12 @@
+@media only screen and (min-width: 641px) {
+    .hamburger {
+        display: none;
+    }
+
+    #nav-bar {
+        display: block;
+    }
+}
+@media only screen and (min-width: 1025) {
+
+}
